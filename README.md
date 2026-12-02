@@ -5,14 +5,15 @@ Welcome to my LeetCode problem-solving repository!
 
 This repository contains my solutions to LeetCode problems, primarily implemented in **C++**. Each solution is organized by difficulty and accompanied by documentation explaining the approach, algorithm, and complexity analysis.
 
+
 ## 📊 Problem-Solving Statistics
 
 | Difficulty | Problems Solved |
-|:---:|:---:|
-| 🟢 Easy | 0 |
+|:---:|---:|
+| 🟢 Easy | 1 |
 | 🟡 Medium | 0 |
 | 🔴 Hard | 0 |
-| **Total** | **0** |
+| **Total** | **1** |
 
 ## 💻 Languages
 
@@ -20,15 +21,19 @@ This repository contains my solutions to LeetCode problems, primarily implemente
 
 ## 📚 Solutions
 
-| # | Problem | Difficulty | Solution |
-|:---:|---|:---:|:---:|
-| — | No problems added yet | — | — |
+| # | Problem | Difficulty | Algorithm | Solution |
+|:---:|---|:---:|---|:---:|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | Brute Force | [View](Easy/0001-Two-Sum/) |
+
 
 ## 📁 Repository Structure
 
 ```text
 LeetCode-Solutions/
 ├── Easy/
+│   └── 0001-Two-Sum/
+│       ├── solution.cpp
+│       └── README.md
 ├── Medium/
 ├── Hard/
 ├── README.md
